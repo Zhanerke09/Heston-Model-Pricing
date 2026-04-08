@@ -1,11 +1,13 @@
-Developed a quantitative finance project implementing the Heston stochastic volatility model for pricing European call options.
+Implemented the Heston stochastic volatility model to price European options using advanced numerical techniques.
 
-Implemented and compared three methods:
+Derived the characteristic function analytically and applied:
 
-* Semi-closed form solution (benchmark)
-* Carr-Madan FFT approach
-* Monte Carlo simulation using the Quadratic-Exponential (QE) scheme
+* Fourier-based pricing (Carr-Madan FFT)
+* Semi-closed form solution via numerical integration
+* Monte Carlo simulation with variance-preserving QE scheme
 
-Evaluated accuracy, computational efficiency, and robustness across different strike prices. Results show strong accuracy of Monte Carlo methods and high efficiency of FFT for large-scale pricing.
+Conducted a full performance comparison across methods, analyzing pricing accuracy, convergence, and computational cost. Demonstrated trade-offs between speed (FFT) and precision (Monte Carlo, semi-closed form).
 
-Technologies: Python, NumPy, SciPy, stochastic modeling, Fourier methods
+This project highlights strong skills in quantitative finance, stochastic processes, and numerical optimization.
+
+Tools: Python (NumPy, SciPy, sklearn), Monte Carlo methods, Fourier transforms
